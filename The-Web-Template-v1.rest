@@ -1,0 +1,65 @@
+HTML Web Template v1 Read Me - This refers to the Web Template at https://github.com/KevinJFoulger/Web-Template/
+
+This template can be used as a foundation to build any website. It is a high level design that can be adapted according to any set of specific website requirements.
+
+This Web Template was built in Visual Studio Code and validated against the W3C HTML Validator: https://validator.w3.org/. This means the HTML has been written correctly.
+
+The template has been designed to:
+- Load quickly.
+- Validate to HTML5.
+- Be good for Search Engines to index.
+- Be compatible with most browsers and devices.
+- Be easy to use and navigate.
+- Meet users’ accessibility needs.
+
+If you’re brand new to Web Design and creating webpages, the simplest way to get started on editing the template, is to copy and paste the code into a blank text file (Notepad or Nano etc – not MS Word) and save to your own computer as index.html. If you then open the file in the same text editor, you can edit and save the HTML to create your own pages. To view it as a webpage, open the same file in a Web browser. This gives an explanation of the tags and their purpose.
+
+<!-- This is a comment.-->
+This is how you write comments to explain what each part of the HTML does. However, on a live page, lots of explanations makes the page slightly bigger and slower to download. It might also give away security features to any bad actors on the Internet. Comments like these can be added anywhere in the HTML of the page. You can always add them in to the development version of your website and remove them, just before publishing on the Web.
+
+<!DOCTYPE html>
+This states the document is written in HTML.
+
+<html lang="en-GB">
+This states the document is written in British English. This helps search engines to index the file under the correct human language. Change this to suit your own language, for example en-US (American-English).
+
+Every HTML webpage is split into two sections: the head and the body. The technical parts of the webpage go into the head and the presentation part goes into the body.
+
+The Head Section
+
+<meta charset="utf-8">
+This explains which character set the document uses. This is the best encoding standard to use and can help with non Roman character sets like Japanese, for example.
+
+<meta name="viewport" content="width=device-width, initial-scaled=1.0">
+This enables the webpage to match the width of devices like mobile phones. It is also a tag recognised by search engines and can be rewarded with a higher ranking as it shows you have made the effort to make your webpage display correctly on mobile phones and tablets.
+
+<title>Website/Webpage Title | [by] Your Company</title>
+This is the Title tag and is important for search engines and to explain what the web page is about. A common format for search engine optimisation is to have a brief title followed by a pipe | and then the owner of the website. To edit this, change everything inside the <title></title> opening and closing tags.
+
+<meta name="description" content="Enter a brief description here of what the web page is about and this should appear within the search engine's search results.">
+The meta section is important as this is what will be used to describe your website in the text area under the link that appears search engine result. Make this as attractive as possible and this can be used to persuade visitors to click on your website and not your competitor’s.
+
+The Body Section
+
+<h1>First Heading of the Web Page</h1> - This section is the first heading of your first area of text that will be displayed on your website. The headings must be used in numerical order if they are going to communicate clearly with search engines and screen readers (for people who need the text read out to them). You can have up to 6 layers of headings, if you need that many. By default, heading tags also create a paragraph break underneath them, but this can be over-ridden in Cascading Style Sheets (CSS) which is out of scope of this simple HTML template.
+
+<h2>Second Heading of the Web Page</h2>
+<h3>Third Heading of the Web Page</h3>
+<h4>Fourth Heading of the Web Page</h4>
+<h5>Fifth Heading of the Web Page</h5>
+<h6>Sixth Heading of the Web Page</h6>
+
+<p></p>
+This is a paragraph break. It consists of one opening tag and one closing tag.
+
+<br>
+This is a line break (carriage return).
+
+<strong></strong>
+This makes the text go bold and should only be used to make text bold. Do not use headers to make paragraph text bold, as that is not what they are there for. Likewise, don’t use the strong tag to create headings. 
+
+<a href="https://www.github.com/">GitHub</a>
+This is a link to GitHub. It opens in the same window or tab.
+
+<a href="https://www.github.com/KevinJFoulger" target="_blank">Kevin J Foulger's GitHub page</a>
+This link opens in a new tab. Please be aware that this maybe good for keeping people on your website, but it is not ideal for people using screen readers as it can cause them to become disorientated as they can’t press the Back button to go back, because they are now in a new tab. Perhaps add an icon or message to state that the link opens in a new tab.
