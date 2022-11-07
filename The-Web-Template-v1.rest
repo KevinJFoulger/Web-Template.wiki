@@ -1,5 +1,5 @@
 HTML Web Template v1 Read Me - This refers to the Web Template at: 
-https://github.com/KevinJFoulger/Web-Template/wiki/The-Web-Template-v1
+https://github.com/KevinJFoulger/Web-Template/blob/master/index.html
 
 This template can be used as a foundation to build any website. It is a high level design that can be adapted according to any set of specific website requirements.
 
